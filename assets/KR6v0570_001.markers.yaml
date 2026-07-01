@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR6v0570/bkk/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: 其他, offset: 0, content: 文化, id: KR6v0570_TX_001-mulu-1, level: '1'}
+  - {type: 其他, offset: 0, content: 佛教化的世界宗教學術觀, id: KR6v0570_TX_001-mulu-2, level: '2'}
+  back: []
+hash: sha256:bb83e02430e4f6e247d7eec3da140343455a93d4ee28f198b8fd5df83738b91a

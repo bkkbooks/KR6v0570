@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0570/tx/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 佛教化的世界宗教學術觀老莊華嚴宗佛教化之儒教宗附此道教道院同善等社天台宗佛教化之神教宗理門等門及日本神出道教餘鬼神教世印度新舊婆慈恩宗的佛教化之梵教宗三羅門教各派新舊耶穌嘉祥宗佛教化之基教宗本應化的救世教及墨家殊勝的覺世根人天佛教淨土宗大乘佛教佛教化之回教宗乘佛希臘以來各真言宗教佛教化之哲學宗法西洋哲學一切達禪宗佛教化之科學宗科學一切宣律宗佛教化之藝術宗藝術見海刊五卷五期
+  hash: sha256:413b2043fa3b9ef67bf68fa2c5625a233535ce08cabc3d46b610ec68fd31fd73
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0570_TX_001-juan-start, juan_n: '001'}
+metadata:
+  title: 太虛大師全書．第十三編　宗用論
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX20/TX20n0013.xml
+    old_id: TX20n0013
+hash: sha256:ea273592667734eebd50c710a5457fa69aa826962d0ff0ef753c688d901f2dda
