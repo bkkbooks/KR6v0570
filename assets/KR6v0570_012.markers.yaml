@@ -15,8 +15,6 @@ markers:
   - {type: xml-element, offset: 15, content: '', id: KR6v0570_TX_012-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': other}}
   - {type: line-break, offset: 15, content: '', id: KR6v0570_TX_012-c106a03, ed: TX, 'n': c106a03}
   - {type: xml-element, offset: 15, content: '', id: pTX20pc106a0301, name: p, role: open, attrs: {'xml:id': pTX20pc106a0301, style: 'margin-left:0em;text-indent:2em'}}
-  - {type: substitution, offset: 15, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4561}}
-  - {type: substitution, offset: 19, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0294}}
   - {type: punctuation, offset: 25, content: ，, id: KR6v0570_TX_012-bkkpn5}
   - {type: punctuation, offset: 38, content: 。, id: KR6v0570_TX_012-bkkpn6}
   - {type: line-break, offset: 48, content: '', id: KR6v0570_TX_012-c106a04, ed: TX, 'n': c106a04}
@@ -71,7 +69,6 @@ markers:
   - {type: punctuation, offset: 286, content: 。, id: KR6v0570_TX_012-bkkpn37}
   - {type: line-break, offset: 295, content: '', id: KR6v0570_TX_012-c107a10, ed: TX, 'n': c107a10}
   - {type: punctuation, offset: 301, content: ；, id: KR6v0570_TX_012-bkkpn38}
-  - {type: substitution, offset: 317, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4555}}
   - {type: punctuation, offset: 319, content: 。, id: KR6v0570_TX_012-bkkpn39}
   - {type: punctuation, offset: 321, content: 、, id: KR6v0570_TX_012-bkkpn40}
   - {type: line-break, offset: 329, content: '', id: KR6v0570_TX_012-c107a11, ed: TX, 'n': c107a11}
@@ -89,4 +86,4 @@ markers:
   - {type: punctuation, offset: 388, content: ）, id: KR6v0570_TX_012-bkkpn49}
   - {type: xml-element, offset: 388, content: '', id: KR6v0570_TX_012-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:57efbe625ee3bc3ece1db7792ea5993017115857eb7d53c9080a7eb2a9d17aa0
+hash: sha256:d7ccd08751a19becb7a5346fae049de8cb714e346d2b510b019ad2db270d87f5
